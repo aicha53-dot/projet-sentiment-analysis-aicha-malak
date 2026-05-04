@@ -1,0 +1,21 @@
+# Environnement Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données lourdes
+data/*.csv
+outputs/*.csv
+
+# Fichiers autorisés
+!data/README_DATA.md
+!outputs/dataset_phase1_exploration_sample.csv
+
+# Système
+.DS_Store
+Thumbs.db
